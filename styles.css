@@ -29,12 +29,13 @@ body {
 
 .mode {
   display: flex;
-  align-items: center;
+  transform: translateY(-150%);
+  
 }
 
 .mode i {
-  font-size: 26px;
-  padding: 10px 30px;
+  font-size: 20px;
+  padding: 0 30px;
   border-radius: 20%;
   
   color: #333;
